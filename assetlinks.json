@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "PACKAGE_NAME_PLACEHOLDER",
+      "sha256_cert_fingerprints": [
+        "FB:02:02:51:D1:46:C6:9A:71:DC:19:98:10:F0:88:26:29:43:B2:A0:CD:95:C0:79:86:B2:7A:A0:7D:03:7F:7A"
+      ]
+    }
+  }
+]
